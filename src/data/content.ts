@@ -1,18 +1,24 @@
 export type Project = {
+  slug: string
   title: string
   type: string
-  description: string
-  impact: string
+  summary: string
+  role: string
+  problem: string
+  solution: string
+  result: string
   stack: string[]
-  outcome: string
+  highlight: string
   liveUrl: string
   repoUrl: string
 }
 
 export type SocialPost = {
+  slug: string
   title: string
   platform: string
-  label: string
+  format: string
+  creativeFocus: string
   metric: string
   link: string
 }
@@ -33,38 +39,53 @@ export const navigation = [
 
 export const projects: Project[] = [
   {
+    slug: 'workflow-command-center',
     title: 'Workflow Command Center',
     type: 'Full-Stack SaaS',
-    description:
-      'Built a dashboard for teams to manage delivery operations, automate status updates, and centralize reporting in one place.',
-    impact:
-      'Reduced manual coordination overhead and gave stakeholders a cleaner decision-making view through real-time reporting.',
-    outcome: 'Operations dashboard with automation hooks and decision-ready reporting.',
+    summary: 'A delivery operations platform designed to reduce manual follow-up and give teams one clean place to track execution.',
+    role: 'Product engineering, frontend architecture, API integration, reporting UX',
+    problem:
+      'Operations teams were juggling updates across spreadsheets, chat threads, and fragmented dashboards, which made status reporting slow and error-prone.',
+    solution:
+      'Built a central workspace with structured job tracking, automated status flows, and a reporting layer that surfaced bottlenecks earlier.',
+    result:
+      'Created a more reliable operating rhythm for teams and a clearer decision-making view for stakeholders reviewing delivery progress.',
     stack: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Tailwind'],
+    highlight: 'Proves Lemi can design a practical product flow and translate messy business operations into a cleaner system.',
     liveUrl: '#',
     repoUrl: '#',
   },
   {
+    slug: 'creator-analytics-hub',
     title: 'Creator Analytics Hub',
     type: 'Web App',
-    description:
-      'Designed a content performance workspace that organizes campaigns, tracks engagement signals, and highlights what creative formats are working.',
-    impact:
-      'Made it easier to connect creative output with audience behavior, blending product thinking with visual storytelling.',
-    outcome: 'Analytics workspace designed for fast iteration on campaigns and creative formats.',
+    summary: 'A content insights dashboard connecting campaign output to audience behavior in a way creators can actually act on.',
+    role: 'Frontend implementation, dashboard UX, data visualization, interaction design',
+    problem:
+      'Creative performance data was scattered across platform dashboards, making it hard to compare formats, campaigns, and audience response quickly.',
+    solution:
+      'Designed a focused analytics workspace that groups content by campaign, highlights engagement patterns, and makes high-performing creative easier to identify.',
+    result:
+      'Turned noisy analytics into a readable decision tool that reflects both product thinking and an understanding of content strategy.',
     stack: ['React', 'Vite', 'Firebase', 'Framer Motion', 'Charting'],
+    highlight: 'Shows the overlap between technical implementation and Lemi’s creator perspective on engagement and presentation.',
     liveUrl: '#',
     repoUrl: '#',
   },
   {
+    slug: 'service-api-platform',
     title: 'Service API Platform',
     type: 'Backend API',
-    description:
-      'Developed a modular API layer focused on reliability, clean contracts, and maintainable service boundaries for business workflows.',
-    impact:
-      'Improved delivery speed for new features by creating a predictable backend foundation with reusable endpoint patterns.',
-    outcome: 'Stable API base with cleaner contracts and faster feature delivery.',
+    summary: 'A modular API foundation built for maintainability, consistent contracts, and faster expansion of core services.',
+    role: 'Backend engineering, API design, service structuring, developer workflow',
+    problem:
+      'Service logic was difficult to scale because endpoint behavior, validation, and data flow patterns were inconsistent across the codebase.',
+    solution:
+      'Introduced a cleaner API structure with reusable patterns for validation, error handling, and endpoint organization to reduce implementation drift.',
+    result:
+      'Gave the product team a more predictable backend foundation that made future feature work easier to ship and maintain.',
     stack: ['Node.js', 'Express', 'REST API', 'PostgreSQL', 'Postman'],
+    highlight: 'Demonstrates backend thinking, cleaner contracts, and the ability to shape maintainable service architecture.',
     liveUrl: '#',
     repoUrl: '#',
   },
@@ -72,30 +93,38 @@ export const projects: Project[] = [
 
 export const socialPosts: SocialPost[] = [
   {
+    slug: 'night-drive-visual-story',
     title: 'Night Drive Visual Story',
     platform: 'Instagram Reel',
-    label: 'Visual pacing + mood direction',
+    format: 'Cinematic Reel',
+    creativeFocus: 'Visual pacing, color mood, and movement timing',
     metric: '124K views',
     link: '#',
   },
   {
+    slug: 'portrait-sequence-cut',
     title: 'Portrait Sequence Cut',
     platform: 'TikTok',
-    label: 'Short-form edit with cinematic transitions',
+    format: 'Short-form portrait edit',
+    creativeFocus: 'Subject framing, transitions, and emotional rhythm',
     metric: '43K likes',
     link: '#',
   },
   {
+    slug: 'behind-the-build',
     title: 'Behind The Build',
     platform: 'YouTube Short',
-    label: 'Tech storytelling with creator energy',
+    format: 'Builder story short',
+    creativeFocus: 'Tech storytelling with creator-led pacing',
     metric: '18K views',
     link: '#',
   },
   {
+    slug: 'lifestyle-product-reel',
     title: 'Lifestyle Product Reel',
     platform: 'Instagram Reel',
-    label: 'Brand framing and motion detail',
+    format: 'Product lifestyle reel',
+    creativeFocus: 'Brand framing, motion detail, and product atmosphere',
     metric: '67K plays',
     link: '#',
   },
@@ -121,9 +150,9 @@ export const skillGroups = [
 ]
 
 export const heroStats = [
-  { label: 'Focus', value: 'Developer credibility first' },
-  { label: 'Build Style', value: 'Clean systems + visual precision' },
-  { label: 'Output', value: 'Products, APIs, and cinematic content' },
+  { label: 'Focus', value: 'Software engineering first, with proof-driven project framing' },
+  { label: 'Build Style', value: 'Clear systems, polished interfaces, and practical execution' },
+  { label: 'Output', value: 'Full-stack products, APIs, dashboards, and cinematic brand content' },
 ]
 
 export const contactMethods: ContactMethod[] = [

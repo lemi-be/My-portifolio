@@ -124,8 +124,8 @@ function App() {
           <Reveal>
               <SectionHeader
                 eyebrow="Engineering Workspace"
-                title="Selected projects built to show technical depth and product thinking."
-                description="This is the core of the portfolio: large project cards with clear outcomes, modern stacks, and recruiter-friendly framing."
+                title="Selected projects framed around the actual problem, solution, and result."
+                description="This section is where Lemi's capability should be proved, not implied. Each card is structured like a short case study so recruiters and clients can quickly understand what was built and why it matters."
             />
           </Reveal>
 
@@ -169,11 +169,28 @@ function App() {
                   </div>
 
                   <h3 className="mt-4 font-heading text-2xl font-semibold tracking-tight">{project.title}</h3>
-                  <p className="mt-4 text-base leading-7 text-[var(--color-secondary)]">{project.description}</p>
-                  <p className="mt-3 text-base leading-7 text-[var(--color-secondary)]">{project.impact}</p>
+                  <p className="mt-4 text-base leading-7 text-[var(--color-secondary)]">{project.summary}</p>
+                  <div className="proof-grid">
+                    <div className="proof-item">
+                      <span className="proof-label">Role</span>
+                      <p className="proof-copy">{project.role}</p>
+                    </div>
+                    <div className="proof-item">
+                      <span className="proof-label">Problem</span>
+                      <p className="proof-copy">{project.problem}</p>
+                    </div>
+                    <div className="proof-item">
+                      <span className="proof-label">Solution</span>
+                      <p className="proof-copy">{project.solution}</p>
+                    </div>
+                    <div className="proof-item">
+                      <span className="proof-label">Result</span>
+                      <p className="proof-copy">{project.result}</p>
+                    </div>
+                  </div>
                   <div className="project-outcome">
-                    <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-[var(--color-muted)]">Outcome</span>
-                    <p className="mt-2 text-sm leading-6 text-[var(--color-secondary)]">{project.outcome}</p>
+                    <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-[var(--color-muted)]">Why this project matters</span>
+                    <p className="mt-2 text-sm leading-6 text-[var(--color-secondary)]">{project.highlight}</p>
                   </div>
 
                   <div className="mt-5 flex flex-wrap gap-2">
@@ -200,7 +217,7 @@ function App() {
             <SectionHeader
               eyebrow="Cinematic Content"
               title="Short-form visual work that supports the brand without slowing down the site."
-              description="The creator section is curated and lightweight, designed to reinforce taste, storytelling, and audience awareness while keeping the engineering work primary."
+              description="This section should reinforce taste, storytelling, and audience understanding. It works best when it shows real posts, real platform context, and enough signal to prove creative range."
             />
           </Reveal>
 
@@ -217,7 +234,8 @@ function App() {
                     <div className="social-gradient" />
                     <div className="social-copy">
                       <p className="text-sm font-semibold text-white">{post.title}</p>
-                      <p className="mt-2 text-xs leading-5 text-white/78">{post.label}</p>
+                      <p className="mt-2 text-xs leading-5 text-white/78">{post.format}</p>
+                      <p className="mt-2 text-xs leading-5 text-white/78">{post.creativeFocus}</p>
                       <div className="social-stat">{post.metric}</div>
                     </div>
                   </div>
