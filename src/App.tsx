@@ -6,7 +6,10 @@ import { Card } from './components/Card'
 import { Navbar } from './components/Navbar'
 import { Reveal } from './components/Reveal'
 import { SectionHeader } from './components/SectionHeader'
-import { contactMethods, heroStats, projects, skillGroups, socialPosts } from './data/content'
+import { projects } from './data/projects'
+import { skillGroups } from './data/skills'
+import { contactMethods, heroStats } from './data/site'
+import { socialPosts } from './data/socials'
 
 function App() {
   return (
@@ -22,8 +25,7 @@ function App() {
                 Building scalable software solutions. Directing cinematic content.
               </h1>
               <p className="max-w-2xl text-lg leading-8 text-[var(--color-secondary)] sm:text-xl">
-                Lemi Bekele crafts robust digital products with a clean engineering mindset and a creator&apos;s eye for
-                visual rhythm, clarity, and detail.
+                Lemi Bekele builds robust digital products with a clean engineering mindset and a strong visual standard.
               </p>
             </div>
 
@@ -89,21 +91,17 @@ function App() {
               <SectionHeader
                 eyebrow="About"
                 title="Engineering first, with a creator's eye sharpening the finish."
-                description="The portfolio positions Lemi Bekele primarily as a software engineer while using cinematic work to reinforce taste, storytelling, and attention to detail."
+                description="Software engineering leads the story. Cinematic work supports the finish."
               />
             </Reveal>
 
             <Reveal delay={0.08}>
               <Card className="space-y-6">
                 <p className="text-lg leading-8 text-[var(--color-secondary)]">
-                  I build scalable web products with a strong focus on maintainable architecture, practical user
-                  experience, and reliable delivery. My work is grounded in solving real problems through clear systems,
-                  clean interfaces, and thoughtful implementation choices.
+                  I build scalable web products with a strong focus on maintainable architecture, practical UX, and reliable delivery.
                 </p>
                 <p className="text-lg leading-8 text-[var(--color-secondary)]">
-                  Alongside engineering, I create cinematic short-form content. That creative practice sharpens how I
-                  think about pacing, hierarchy, visual composition, and audience attention, which feeds directly back
-                  into building stronger digital experiences.
+                  Alongside engineering, I create cinematic short-form content. That practice sharpens how I think about pacing, hierarchy, and presentation.
                 </p>
                 <div className="grid gap-4 sm:grid-cols-2">
                   <div className="inner-panel">
@@ -125,7 +123,7 @@ function App() {
               <SectionHeader
                 eyebrow="Engineering Workspace"
                 title="Selected projects framed around the actual problem, solution, and result."
-                description="This section is where Lemi's capability should be proved, not implied. Each card is structured like a short case study so recruiters and clients can quickly understand what was built and why it matters."
+                description="Short case studies showing what was built, why it mattered, and how it was approached."
             />
           </Reveal>
 
@@ -172,20 +170,12 @@ function App() {
                   <p className="mt-4 text-base leading-7 text-[var(--color-secondary)]">{project.summary}</p>
                   <div className="proof-grid">
                     <div className="proof-item">
-                      <span className="proof-label">Role</span>
-                      <p className="proof-copy">{project.role}</p>
+                      <span className="proof-label">Role + Problem</span>
+                      <p className="proof-copy">{project.role}. {project.problem}</p>
                     </div>
                     <div className="proof-item">
-                      <span className="proof-label">Problem</span>
-                      <p className="proof-copy">{project.problem}</p>
-                    </div>
-                    <div className="proof-item">
-                      <span className="proof-label">Solution</span>
-                      <p className="proof-copy">{project.solution}</p>
-                    </div>
-                    <div className="proof-item">
-                      <span className="proof-label">Result</span>
-                      <p className="proof-copy">{project.result}</p>
+                      <span className="proof-label">Solution + Result</span>
+                      <p className="proof-copy">{project.solution} {project.result}</p>
                     </div>
                   </div>
                   <div className="project-outcome">
@@ -214,10 +204,10 @@ function App() {
 
         <section id="content" aria-labelledby="content-title" className="site-shell section-space border-t border-black/5">
           <Reveal>
-            <SectionHeader
-              eyebrow="Cinematic Content"
-              title="Short-form visual work that supports the brand without slowing down the site."
-              description="This section should reinforce taste, storytelling, and audience understanding. It works best when it shows real posts, real platform context, and enough signal to prove creative range."
+              <SectionHeader
+                eyebrow="Cinematic Content"
+                title="Short-form visual work that supports the brand without slowing down the site."
+                description="A lightweight creator section that reinforces taste, storytelling, and audience awareness."
             />
           </Reveal>
 
@@ -251,11 +241,11 @@ function App() {
               <SectionHeader
                 eyebrow="Technical Skills"
                 title="A balanced stack across frontend, backend, delivery tooling, and content craft."
-                description="The grouping keeps the site recruiter-friendly while still showing range across implementation and creative execution."
+                description="Core tools across implementation, delivery, and content craft."
               />
 
               <div className="mt-8 flex flex-wrap gap-3">
-                <a href="#" className="social-link">
+                <a href="https://instagram.com/lami_ofii" className="social-link" target="_blank" rel="noreferrer">
                   <Video size={18} />
                   Instagram
                 </a>
@@ -263,7 +253,7 @@ function App() {
                   <Play size={18} />
                   YouTube
                 </a>
-                <a href="#" className="social-link">
+                <a href="https://github.com/lemi-be" className="social-link" target="_blank" rel="noreferrer">
                   <Globe size={18} />
                   GitHub
                 </a>
@@ -296,13 +286,11 @@ function App() {
                   Let&apos;s build something clear, fast, and memorable.
                 </h2>
                 <p className="mt-5 max-w-2xl text-lg leading-8 text-[var(--color-secondary)]">
-                  This portfolio is built to open conversations around product engineering, full-stack development, and
-                  thoughtful digital presentation. If you&apos;re hiring, collaborating, or building something ambitious,
-                  let&apos;s connect.
+                  Open to conversations around product engineering, full-stack development, and thoughtful digital execution.
                 </p>
 
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                  <Button href="mailto:hello@lamiofi.dev">
+                  <Button href="mailto:hello@lemibekele.et">
                     <Mail size={18} />
                     Email Lami Ofi
                   </Button>

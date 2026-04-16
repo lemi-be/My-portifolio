@@ -1,6 +1,6 @@
 import { Menu, X } from 'lucide-react'
 import { useState } from 'react'
-import { navigation } from '../data/content'
+import { navigation } from '../data/navigation'
 import { Button } from './Button'
 
 export function Navbar() {
